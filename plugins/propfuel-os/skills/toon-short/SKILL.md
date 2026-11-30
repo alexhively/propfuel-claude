@@ -36,9 +36,13 @@ A 60-90s vertical cartoon of ONE true story with a twist, hand-inked cel look, d
 - New cast and sets every story; never reuse, never copy a channel's characters (gets videos claimed, channels flagged).
 
 ## Corrections (newest first)
+- 2026-11-30: A raised pose (toast, fist up) gets its own drawn layer, never a rotated forearm; the rotated rig left the mug sitting in the caption band. Why: test render, captions must stay clear of hands.
+- 2026-11-30: Match the drawn age to the story's year (Franklin was 21 in 1727, drawn old). Why: test render; we cut the age from the caption instead of redrawing.
+- 2026-11-30: Captions at y≈1190 (inside the 9:16 safe box, below the chin in close-ups); check the wide shot so resting props don't sit under them.
 - 2026-11-30: Never draw a real living person, so real clients/staff in a PropFuel story become original invented caricatures (unnamed or role-named). Why: the prompt's own rule; also client likeness needs consent.
 
 ## Examples
+- 2026-11-30 test (Alex: "it did it"): Ben Franklin starts the Junto, 10s, captions only. Video `~/Desktop/toon-test-franklin-10s.mp4`; working renderer [render_example.py](render_example.py) (ink kit, cut-out rig, parallax set, spring camera, finish pass, captions, ffmpeg). Copy it and swap the cast/set/captions: `python3 render.py build stills 20,120` → check stills → `python3 render.py video` (~45s on an 8-core Mac).
 - Proof (from the guide): a channel in this style (Zelva) posted 12 Shorts in under two weeks, 8.5M views, top Short 2.3M, 26K subs.
 
 ## Before it ships
@@ -48,4 +52,5 @@ A 60-90s vertical cartoon of ONE true story with a twist, hand-inked cel look, d
 - Every true-story fact checked; list anything unconfirmed.
 
 ## Changelog
+- 2026-11-30: Added the first test render, render_example.py and three corrections, from Alex's session.
 - 2026-11-30: Created from the TOON Guide Google Doc, from Alex's session.
