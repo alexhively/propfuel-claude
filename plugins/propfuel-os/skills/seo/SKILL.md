@@ -1,6 +1,6 @@
 ---
 name: seo
-description: An SEO agency in a skill, for any organization. Use for SEO, keyword research, site audit, technical SEO, crawlability and indexability, Core Web Vitals, meta titles and descriptions, H1s, schema and structured data, page outline or brief, "optimize this page", new landing pages or blogs for SEO, backlinks, GEO / AEO / AI search / LLM visibility, the monthly SEO report, or the weekly SEO check-in. Claude runs the program end to end (audit, keywords, fixes, outlines, articles, reports) and a named person approves every change that ships. Org specifics live in org/<slug>.md.
+description: An SEO agency in a skill, for any organization. Use for SEO, keyword research, site audit, technical SEO, crawlability and indexability, Core Web Vitals, meta titles and descriptions, H1s, schema and structured data, page outline or brief, "optimize this page", new landing pages or blogs for SEO, backlinks, GEO / AEO / AI search / LLM visibility, the monthly SEO report, or the weekly SEO check-in. Claude runs the program end to end (audit, keywords, fixes, outlines, articles, reports) and a named person approves every change that ships. Org specifics live in one profile file per organization under org/.
 ---
 
 # SEO (agency in a skill)
@@ -67,6 +67,7 @@ Difficulty is always a SERP judgment when no KD tool exists.
 - Config dir: env `SEO_CONFIG_DIR`, default `~/.config/seo`, falling back to `~/.config/propfuel` if that exists. Files: `gsc.json` (token), `google-ads.env`, `google-ads-adc.json` (OAuth client).
 
 ## 5. Changelog
+- 2026-11-30: description without angle brackets (claude.ai rejects XML-like tags).
 - 2026-11-25: org-agnostic: method in SKILL.md and references, org specifics in org/<slug>.md; merged the ECC generic SEO checklist.
 - 2026-11-25: Basic API denied twice (Internal app); volumes come from Keyword Planner in Chrome.
 - 2026-11-25: Keyword Planner script (scripts/kp.py); Google Ads Basic access only, no paid SEO tool.
