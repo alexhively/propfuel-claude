@@ -1,6 +1,6 @@
 ---
 name: discovery-power-words
-description: "A small bank of words that make discovery questions land harder: risk, reality, settle, believe and deserve. Each word comes with ready-to-use questions written for association membership teams, when to use it in the call, and when it would feel like pressure instead. Use it when someone asks for 'better discovery questions', 'questions that hit harder', 'power words for sales calls', 'how do I get them to feel the pain', or wants a call plan or call review sharpened. It works alongside sales-discovery-call and sales-discovery-v2. It suggests questions; it never contacts anyone."
+description: "A small bank of words that make discovery questions land harder: risk, reality, settle, believe and deserve. Each word comes with ready-to-use questions written for association membership teams, when to use it in the call, and when it would feel like pressure instead. Use it when someone asks for 'better discovery questions', 'questions that hit harder', 'power words for sales calls', 'how do I get them to feel the pain', or wants a call plan or call review sharpened. It is built into sales-discovery-call and sales-discovery-v2 (v1.1.0) and also works on its own. It suggests questions; it never contacts anyone."
 metadata:
   version: 1.0.0
   origin: Adapted from an Instagram reel by Madison DeCoste (Remote High-Ticket Sales), 'How I use words that hit deeper' (https://www.instagram.com/reel/DfgR0FHlGms/), Dec 18 2026. Structure only, written in our own words and adapted for B2B association sales.

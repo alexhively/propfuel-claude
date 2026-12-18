@@ -2,7 +2,7 @@
 name: sales-discovery-call
 description: "Preps, runs and reviews a sales discovery call with the CLOSER structure: Clarify why they came, Label the gap, Overview past pain, Sell the outcome (not the process), Explain away concerns, Reinforce with a booked next step or a referral. Use before a demo or discovery call ('prep me for my call with X', 'discovery call plan', 'call script'), live as a talk-track cheat sheet, or after a call to score a Gong recording against the six steps and write the follow-up. Facts and proof come from the OS masters; it never invents proof."
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   origin: Adapted from an Alex Hormozi (@hormozi) Instagram reel on his CLOSER sales framework (https://www.instagram.com/reel/Dgi91wOoxi_/), Dec 18 2026. Structure only, written in our own words.
 ---
 
@@ -49,10 +49,16 @@ Keep rotating them. A surface answer ("our survey response is low") usually hide
 - "What have you tried so far?" "How did that go?"
 - "What happens if this is still the same in a year?"
 
+**Power words (`discovery-power-words`):** once you have the facts, use one sharper question to turn a polite answer into a real one:
+- **Risk:** "What's at risk if renewals look the same next year?"
+- **Settle:** "Is that a number you've chosen, or one you've settled for?"
+
+Ask it, then stay quiet.
+
 Stop when they've said the cost in their own words: lapsed dues, a board asking for numbers, staff time, members who go quiet.
 
 ### S - Sell the outcome, not the process
-Hormozi's line is to sell the vacation, not the plane flight: the destination, not the security line and the bad Wi-Fi. Talk about what changes for their members and their team, in their words from C, L and O. Leave out how the platform works, setup steps and integrations unless they ask.
+Hormozi's line is to sell the vacation, not the plane flight: the destination, not the security line and the bad Wi-Fi. Talk about what changes for their members and their team, in their words from C, L and O. Open it with a **reality** question so they paint the picture first: "What reality do you want for your membership team a year from now?" Leave out how the platform works, setup steps and integrations unless they ask.
 - "Picture next renewal season: you already know which members are unhappy, because they told you in one click two months earlier, and someone on your team already followed up."
 - Back it up with one or two sourced proof points that match their situation, such as a peer association, "370+ associations", or 12% average revenue growth next to 0.98% for the average association.
 - Show only the parts of the demo that close their gap. One relevant campaign beats a full tour.
@@ -72,6 +78,8 @@ Common PropFuel concerns are "our members won't respond", "no staff time", "we a
 
 **Committee deals:** "I need to talk to my ED" is a next step, not a no. Help them sell it inside: offer a short recap, a `campaign-walkthrough`, or a second call with the decision-maker.
 
+**Before and after the price, test belief:** "Do you believe this would work for your members?" If no: "What would you need to see?" Use **deserve** ("Does your team deserve a renewal season that isn't a scramble?") only with a champion who has already shared frustration, aimed at the team or members, never the person.
+
 ### R - Reinforce
 The call doesn't end with "we'll be in touch". Every call ends with a dated next step on the calendar before you hang up.
 - **They're moving forward:** confirm what happens next and when, so they don't back out, and set them up to see value fast. Ask for a referral: "Who else do you know at another association dealing with this?"
@@ -82,15 +90,16 @@ The call doesn't end with "we'll be in touch". Every call ends with a dated next
   - account snapshot;
   - why they booked;
   - a gap hypothesis;
-  - 5-6 O-questions tailored to them;
+  - 5-6 O-questions tailored to them, including 2-3 power-word questions (risk, settle, reality, believe) and where each goes;
   - the 2 proof points to use in S;
   - the 3 most likely concerns and which close fits each;
   - the next step to aim for.
-- **Live:** a cheat sheet of half a page or less: the six step names, 2 questions each and the five closes.
+- **Live:** a cheat sheet of half a page or less: the six step names, 2 questions each, the five closes and one power-word question per word.
 - **Review:** a score for each step (done, partial or missed), each with a timestamp from the transcript. Include:
   - their exact words for the core problem and the gap;
   - which concerns came up and how each was handled;
   - whether a dated next step was booked;
+  - 2-3 moments where a power-word question would have deepened the answer, with the exact question to try;
   - 3 coaching notes;
   - a draft follow-up email in the rep's voice (`email-voice`) that recaps the gap and the agreed next step.
 
@@ -113,6 +122,8 @@ The call doesn't end with "we'll be in touch". Every call ends with a dated next
 - `hormozi-skills:objection-destroyer` and `hormozi-skills:hormozi-pitch`: deeper objection and pitch work.
 - `email-voice`: follow-ups.
 - `lead-intelligence`: account research.
+- `discovery-power-words`: the full word bank and guardrails.
 
 ## Changelog
+- 2026-12-18 (Fri): v1.1.0 — power words added from `discovery-power-words` (Madison DeCoste reel) at Alex's request: risk/settle questions in discovery, reality for the after-picture, believe around the price, deserve only if earned, one per call. Added to Prep, Live and Review output.
 - 2026-12-18 (Fri): Created from the transcript of the Hormozi CLOSER reel (local Whisper transcription), at Alex's request. It was adapted for multi-call, committee B2B sales: the first-call close is a dated next step. Prep, Live and Review modes were added.

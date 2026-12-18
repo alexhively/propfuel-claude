@@ -2,7 +2,7 @@
 name: sales-discovery-v2
 description: "Sales discovery call V2: a four-part call (Intro, Discovery, Pitch, Close) plus next steps. Covers the four-item opener, recap-label-confirm loops until you get a hell yes on the pain, a pitch that stacks problem, solution and benefit three times before the ask, stating the price and then going quiet, confirming value and triaging, five closes with Acknowledge-Associate-Ask between loops, the five objection types (time, money, authority, preference, timing), and a referral or a meeting booked from the meeting. Use for call prep, a live cheat sheet or a Gong call review when someone asks for 'discovery V2', 'sales call structure' or 'the four-part call'. V1 (sales-discovery-call, CLOSER) stays as is."
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   origin: Adapted from an Alex Hormozi (@hormozi) Instagram reel, 'Top 1% sales call structure' (https://www.instagram.com/reel/DgdBqDOz1g2/), Dec 18 2026. Structure only, written in our own words; the on-screen slides were read from frames.
 ---
 
@@ -47,6 +47,12 @@ The "yep" to "sound good?" is the first small yes. Skip the small talk about the
    - **"What else?"** Then run the loop again.
 
    Aim for **2 to 3 problems**, each with its own hell yes. A lukewarm "kind of" means the loop isn't finished.
+4. **Sharpen with power words (`discovery-power-words`).** When an answer stays polite, ask one sharper question, then stay quiet:
+   - **Risk:** "What's at risk if renewals look the same next year?"
+   - **Settle:** "Is that a number you've chosen, or one you've settled for?"
+   - **Reality** (to close discovery and set up the pitch): "What reality do you want for your membership team a year from now?"
+
+   Before and after the price in Part 3, test **belief**: "Do you believe this would work for your members?" Use **deserve** only with a champion who has already shared frustration, aimed at the team or members. One power word per call is usually enough; never use them to invent urgency.
 
 ## Part 3 - Pitch: stack three, then ask
 - **Don't pitch the product.** Show them that what they told you maps to what PropFuel does. Use one line for each problem: their problem, the part of PropFuel that solves it, and the benefit in their own words. Keep the demo to only those parts.
@@ -93,18 +99,19 @@ The "yep" to "sound good?" is the first small yes. Skip the small talk about the
 - **Prep:**
   - the four-item opener filled in;
   - a gap hypothesis;
-  - 6 or so pull-teeth questions tailored to the account;
+  - 6 or so pull-teeth questions tailored to the account, including 2-3 power-word questions and where each goes;
   - the likely 2 to 3 problems, each with its problem → solution → benefit line;
   - 2 sourced proof points;
   - the likely objection types and the close to use for each;
   - a BAMFAM target meeting.
-- **Live:** a one-screen cheat sheet: the five parts, the recap-label-confirm loop, AAA, the five closes and the BAMFAM lines.
+- **Live:** a one-screen cheat sheet: the five parts, the recap-label-confirm loop, AAA, the five closes, the BAMFAM lines and one power-word question per word.
 - **Review:** for each part, mark it done, partial or missed, with a Gong timestamp. Also report:
   - the number of hell-yes problems;
   - whether three were stacked before the ask;
   - whether the rep stayed quiet after the price;
   - each objection type and how it was handled;
   - whether a dated next step was booked;
+  - 2-3 moments where a power-word question would have deepened the answer, with the exact question to try;
   - 3 coaching notes;
   - a follow-up draft in the rep's voice (`email-voice`).
 
@@ -123,6 +130,8 @@ The "yep" to "sound good?" is the first small yes. Skip the small talk about the
 - `campaign-walkthrough`: the leave-behind for committee deals.
 - `hormozi-skills:objection-destroyer`.
 - `email-voice`.
+- `discovery-power-words`: the full word bank and guardrails.
 
 ## Changelog
+- 2026-12-18 (Fri): v1.1.0 — power words added from `discovery-power-words` (Madison DeCoste reel) at Alex's request: risk/settle questions in discovery, reality for the after-picture, believe around the price, deserve only if earned, one per call. Added to Prep, Live and Review output.
 - 2026-12-18 (Fri): Created from the Hormozi "Top 1% sales call structure" reel: local Whisper transcript plus the on-screen slides read from frames. Built as V2 alongside V1, at Alex's request. Added: a recording-consent note, committee-deal asks, pricing only from sales leadership, and PropFuel versions of the five objection types.
